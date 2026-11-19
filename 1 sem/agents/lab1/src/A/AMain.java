@@ -1,4 +1,3 @@
-
 package A;
 
 import jade.core.Agent;
@@ -10,9 +9,8 @@ public class AMain extends Agent {
 
     @Override
     protected void setup() {
-        System.out.println("Привет! Агент " + getAID().getName() + " готов.");
+        System.out.println("Agent " + getAID().getName() + " ready.");
 
-        // Поведение для получения ответа
         addBehaviour(new CyclicBehaviour(this) {
             @Override
             public void action() {
@@ -28,7 +26,6 @@ public class AMain extends Agent {
             }
         });
 
-        // Поведение для отправки запроса
         addBehaviour(new OneShotBehaviour(this) {
             @Override
             public void action() {
@@ -39,7 +36,7 @@ public class AMain extends Agent {
 
                 send(msg);
 
-                System.out.println("Агент A отправил: Ping");
+                System.out.println("Agent A sent: Ping");
             }
         });
     }

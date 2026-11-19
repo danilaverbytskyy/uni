@@ -1,4 +1,3 @@
-
 package B;
 
 import jade.core.Agent;
@@ -9,7 +8,7 @@ public class BClass extends Agent {
 
     @Override
     protected void setup() {
-        System.out.println("Привет! Агент " + getAID().getName() + " готов.");
+        System.out.println("Agent " + getAID().getName() + " ready.");
 
         addBehaviour(new CyclicBehaviour(this) {
             @Override
@@ -27,7 +26,7 @@ public class BClass extends Agent {
 
                     send(reply);
 
-                    System.out.println("Агент B отправил: Pong");
+                    System.out.println("Agent B sent: Pong");
                 } else {
                     block();
                 }
