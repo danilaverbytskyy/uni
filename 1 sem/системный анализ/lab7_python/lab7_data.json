@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "horizon": "1 год, статический план новых выдач",
+  "unit": "млн руб.",
+  "segments": [
+    {"id":"A1","name":"Крупный корпоративный заёмщик","pd":0.035,"lgd":0.45,"margin":0.065,"capital":0.12,"min":50,"max":250},
+    {"id":"A2","name":"Средний бизнес","pd":0.045,"lgd":0.45,"margin":0.085,"capital":0.11,"min":0,"max":300},
+    {"id":"A3","name":"Малый бизнес с господдержкой","pd":0.03,"lgd":0.25,"margin":0.075,"capital":0.08,"min":150,"max":350},
+    {"id":"A4","name":"Ипотечный заёмщик","pd":0.02,"lgd":0.20,"margin":0.045,"capital":0.06,"min":100,"max":350},
+    {"id":"A5","name":"Потребительский кредит","pd":0.08,"lgd":0.65,"margin":0.14,"capital":0.14,"min":0,"max":200}
+  ],
+  "limits":{"funding":1000,"capital":92,"el":15},
+  "sensitivity":["funding","capital","el","c3"],
+  "changes":[-0.1,0.1]
+}

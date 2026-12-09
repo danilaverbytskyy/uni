@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "lambda": 1.5,
+  "steps": 30,
+  "epsilon": 0.000001,
+  "initial_endogenous": 0.5,
+  "scenarios": {
+    "S0": {},
+    "S1": {"F11": 0.80, "F12": 0.80, "F13": 0.60},
+    "S2": {"F9": 0.80, "F10": 0.40},
+    "S3": {"F9": 0.80, "F10": 0.40, "F11": 0.80, "F12": 0.80, "F13": 0.60}
+  },
+  "control_increment": 0.15,
+  "sensitivity_edges": [["F11","F3"],["F3","F1"],["F12","F5"],["F13","F4"],["F9","F1"],["F5","F2"]],
+  "weight_changes": [-0.2, 0.2]
+}
